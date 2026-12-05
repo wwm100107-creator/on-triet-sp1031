@@ -15,4 +15,5 @@
 ## Cách sử dụng
 
 - **Chạy trực tiếp (không cần cài đặt):** Mở tệp `On-Triet/index.html` trên trình duyệt.
-- **Chạy trên web (Vercel):** Truy cập bản triển khai trực tuyến *(cập nhật sau khi deploy)*.
+- **Chạy trên web (Vercel):** https://on-triet-sp1031.vercel.app
+- **Mã nguồn (GitHub):** https://github.com/wwm100107-creator/on-triet-sp1031
